@@ -4,10 +4,7 @@ const DB_NAME = "smartsave.db";
 
 let dbPromise: Promise<SQLite.SQLiteDatabase> | null = null;
 
-/**
- * Lazily opens the SQLite database and creates the food table on first use.
- * Returns a cached promise so subsequent calls reuse the same connection.
- */
+
 export function getDb(): Promise<SQLite.SQLiteDatabase> {
   if (!dbPromise) {
     dbPromise = (async () => {
