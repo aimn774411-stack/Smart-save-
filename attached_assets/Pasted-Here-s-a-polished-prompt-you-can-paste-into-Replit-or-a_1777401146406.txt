@@ -1,0 +1,251 @@
+Here’s a polished prompt you can paste into Replit (or any AI app builder) to generate your project properly.
+
+---
+
+**Prompt:**
+
+Build a complete **React Native mobile application** called **SmartSave** — a modern food expiration tracker app that helps users reduce food waste by tracking expiry dates of groceries and sending reminders before food expires.
+
+### Technical Requirements
+
+* Use **React Native with Expo**
+* Use a **clean structured folder architecture**
+* Use **SQLite** (local database) for storing food items locally on the device
+* Make sure the database connection is fully implemented
+* The project must be downloadable and runnable locally after generation
+* Use modern UI design (clean, minimal, smooth animations if possible)
+* Use reusable components
+* Add proper comments in code
+
+### Folder Structure
+
+Use a professional folder structure like:
+
+```bash
+SmartSave/
+│
+├── assets/
+│   ├── images/
+│   └── icons/
+│
+├── src/
+│   ├── components/
+│   │   ├── FoodCard.js
+│   │   ├── CustomButton.js
+│   │   └── SearchBar.js
+│   │
+│   ├── screens/
+│   │   ├── HomeScreen.js
+│   │   ├── AddFoodScreen.js
+│   │   ├── ExpiringSoonScreen.js
+│   │   ├── StatisticsScreen.js
+│   │   └── SettingsScreen.js
+│   │
+│   ├── navigation/
+│   │   └── AppNavigator.js
+│   │
+│   ├── database/
+│   │   ├── database.js
+│   │   └── foodService.js
+│   │
+│   ├── utils/
+│   │   ├── notifications.js
+│   │   ├── dateHelper.js
+│   │
+│   ├── styles/
+│   │   └── theme.js
+│   │
+│   └── context/
+│       └── FoodContext.js
+│
+├── App.js
+├── package.json
+└── README.md
+```
+
+---
+
+### App Features
+
+Implement the following features:
+
+#### 1. User Dashboard
+
+* Show all food items
+* Display:
+
+  * Food name
+  * Category
+  * Expiration date
+  * Days remaining
+* Search functionality
+* Filter by category
+
+#### 2. Add Food Items
+
+Users can:
+
+* Add food name
+* Select category
+* Enter purchase date
+* Enter expiration date
+* Upload/select food image (optional)
+
+#### 3. Expiring Soon Alerts
+
+* Detect food items expiring within 3 days
+* Highlight them in red/orange
+* Push local notifications reminder
+
+#### 4. Statistics Screen
+
+Display:
+
+* Total saved items
+* Expired items
+* Food waste reduced estimate
+* Pie chart or simple analytics
+
+#### 5. Settings Screen
+
+* Dark mode toggle
+* Notification settings
+* Delete all data option
+
+---
+
+### UI Design Requirements
+
+Create a modern UI inspired by apps like:
+
+* Notion
+* Google Keep
+* Too Good To Go
+
+Use:
+
+* Soft colors
+* Rounded cards
+* Clean typography
+* Bottom tab navigation
+* Smooth user experience
+
+---
+
+### Navigation
+
+Use:
+
+* Bottom Tab Navigation
+* Stack Navigation for detailed pages
+
+Screens:
+
+* Home
+* Add Food
+* Alerts
+* Statistics
+* Settings
+
+---
+
+### Database
+
+Use SQLite with:
+
+* Create table for food items
+* Insert item
+* Update item
+* Delete item
+* Fetch all items
+* Query expiring items
+
+Food table schema:
+
+```sql
+id INTEGER PRIMARY KEY AUTOINCREMENT
+name TEXT
+category TEXT
+purchaseDate TEXT
+expiryDate TEXT
+imageUri TEXT
+status TEXT
+```
+
+---
+
+### Code Quality
+
+Make sure code follows:
+
+* Clean architecture
+* Separation of concerns
+* Reusable components
+* Proper state management
+* Error handling
+* Responsive design
+
+---
+
+### Academic Project Requirements (VERY IMPORTANT)
+
+Build the app so it helps satisfy this grading rubric:
+
+1. **Project idea and usefulness (10 marks)**
+
+   * Clearly solves food waste issue
+
+2. **Technology choice and explanation (10 marks)**
+
+   * React Native + SQLite explanation included
+
+3. **Planning and design**
+
+   * Include app flow and architecture explanation
+
+4. **User interface quality**
+
+   * Modern and polished design
+
+5. **Main functionality**
+
+   * Full CRUD operations
+
+6. **Navigation and interaction**
+
+   * Smooth navigation system
+
+7. **Data handling**
+
+   * Proper SQLite integration
+
+8. **Code organization**
+
+   * Structured folders and reusable code
+
+9. **Report quality and screenshots**
+
+   * Generate README with screenshots placeholders
+
+10. **GitHub submission**
+
+* Include GitHub-ready project structure
+
+---
+
+### Extra Deliverables
+
+Also generate:
+
+* README.md
+* Installation steps
+* How to run locally
+* Future improvements section
+* Sample screenshots placeholders
+* GitHub deployment instructions
+
+Make this app look professional enough for a university final project.
+
+---
+
+This version is much stronger because it directly targets your rubric, so Replit is less likely to generate messy code.

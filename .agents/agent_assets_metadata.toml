@@ -1,0 +1,13 @@
+uploads = []
+
+[[generated]]
+id = "Kefbota3O55SjbUI-pnsL"
+uri = "file://artifacts/smartsave/assets/images/icon.png"
+type = "image"
+title = "smartsave app icon"
+
+[[outputs]]
+id = "ZINkzFHf4s9oMO70yVY-M"
+uri = "file://artifacts/smartsave/README.md"
+type = "text"
+title = "SmartSave README"
